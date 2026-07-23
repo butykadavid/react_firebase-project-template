@@ -1,0 +1,132 @@
+.app-shell {
+  display: grid;
+  gap: 24px;
+  padding: 32px;
+  width: min(100%, 1100px);
+  margin: 0 auto;
+}
+
+.hero-panel,
+.content-panel,
+.helper-panel {
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  padding: 24px;
+  background: var(--bg);
+  box-shadow: var(--shadow);
+}
+
+.hero-panel {
+  text-align: left;
+}
+
+.content-panel {
+  display: grid;
+  gap: 20px;
+}
+
+.auth-card {
+  display: grid;
+  gap: 14px;
+  text-align: left;
+}
+
+.auth-header {
+  display: grid;
+  gap: 6px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 0.8rem;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  color: var(--text-h);
+}
+
+input {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  font: inherit;
+  background: var(--code-bg);
+}
+
+.toggle-row {
+  display: flex;
+  gap: 10px;
+}
+
+.toggle-btn,
+.primary-btn,
+.secondary-btn,
+.link-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.toggle-btn {
+  background: var(--accent-bg);
+  color: var(--text-h);
+}
+
+.toggle-btn.active,
+.primary-btn {
+  background: var(--accent);
+  color: white;
+}
+
+.secondary-btn,
+.link-btn {
+  background: transparent;
+  color: var(--text-h);
+  border: 1px solid var(--border);
+}
+
+.link-btn {
+  padding: 0;
+  border: none;
+  text-decoration: underline;
+}
+
+.message {
+  padding: 10px 12px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.message.error {
+  background: rgba(220, 38, 38, 0.12);
+  color: #991b1b;
+}
+
+.message.success {
+  background: rgba(34, 197, 94, 0.12);
+  color: #166534;
+}
+
+.helper-panel ul {
+  padding-left: 18px;
+  display: grid;
+  gap: 8px;
+  color: var(--text-h);
+}
+
+@media (max-width: 720px) {
+  .app-shell {
+    padding: 16px;
+  }
+
+  .toggle-row {
+    flex-direction: column;
+  }
+}
